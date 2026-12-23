@@ -154,3 +154,9 @@ serves `index.html` as-is.
 - `index.html` — the entire page (markup, styles, data, charts).
 - `filings.json` — the supplied source data, unchanged.
 - `README.md` — this file.
+
+
+- `ai-chat-transcript.md` — complete AI chat transcript for this submission.
+
+Live page: https://coderyashu09.github.io/filesure-company-story/
+
