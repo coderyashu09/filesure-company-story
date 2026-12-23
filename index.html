@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarangini Packaging Private Limited — A Company's Story</title>
+<meta name="description" content="Nine years of filings for Tarangini Packaging Private Limited, turned into a one-minute story: growth, a setback, a missing year, and every data problem found along the way.">
+<style>
+  /* ---------- Design tokens: light + dark combination ----------
+     Warm off-white page, dark navy header/footer, dark chart panels so
+     the charts pop, white content cards in between. Formal palette. */
+  :root{
+    --ink:#1b2735; --soft:#3c4a5a; --muted:#64748a;
+    --paper:#f6f1e7; --card:#fffdf8; --line:#e2d8c2; --line-gold:#cbb27a;
+    --heading:#14304d; --gold:#8a6414; --gold-soft:#a97a1c;
+    --teal:#0e7c7b; --amber:#9a5f0a; --amber-bg:#fdf0d8;
+    --red:#b3402e; --red-bg:#fbe9e4; --green:#1e7d4f;
+    --dark:#0d1b2e; --dark-2:#091423; --dark-ink:#f2f6fb; --dark-soft:#c9d6e4;
+    --dark-muted:#a9bccc; --dark-line:rgba(201,214,228,.22);
+    --gold-bright:#e8c47c; --amber-bright:#f0bd63; --teal-bright:#2ec4b2;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(27,39,53,.06),0 14px 34px rgba(27,39,53,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:
+      radial-gradient(1100px 520px at 85% -120px, rgba(14,124,123,.08), transparent 60%),
+      radial-gradient(900px 480px at -10% 300px, rgba(217,169,74,.10), transparent 55%),
+      var(--paper);
+    color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:rgba(217,169,74,.45);color:#1b2735}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--heading);line-height:1.2}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  section{padding:48px 0 8px}
+  .kicker{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:8px}
+  h2{font-size:1.75rem;margin-bottom:10px}
+  .lede{color:var(--muted);max-width:72ch;margin-bottom:24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:26px}
+  a{color:var(--teal)}
+  button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  /* ---------- Header (dark) ---------- */
+  header{
+    background:
+      radial-gradient(820px 380px at 88% -60px, rgba(217,169,74,.20), transparent 60%),
+      radial-gradient(700px 420px at -5% 110%, rgba(42,167,154,.22), transparent 60%),
+      linear-gradient(160deg,#0a1a30 0%,#10263f 55%,#0a3532 135%);
+    color:#eef3f7;padding:64px 0 56px;border-bottom:3px solid var(--gold-bright);
+  }
+  header .kicker{color:var(--gold-bright)}
+  header h1{color:#fdf8ec;font-size:clamp(1.9rem,5vw,3.1rem);max-width:18ch;letter-spacing:.01em}
+  header .sub{margin-top:16px;font-size:1.08rem;color:#d3e0ec;max-width:64ch}
+  header .meta{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);border-radius:999px;padding:4px 13px;font-size:.83rem;color:#eef4fa}
+  .chip.warn{border-color:rgba(240,189,99,.75);background:rgba(240,189,99,.14);color:#f8dcab}
+
+  /* ---------- KPI strip (light cards overlapping dark header) ---------- */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-32px;position:relative}
+  .kpi{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold-bright);
+    border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+  .kpi .num{font-family:Georgia,serif;font-size:1.9rem;line-height:1.1;color:var(--gold)}
+  .kpi .lab{font-size:.85rem;color:var(--muted);margin-top:5px}
+  .kpi .num small{font-size:1rem;color:var(--muted)}
+
+  /* ---------- Story chapters (light) ---------- */
+  .chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .chapter{border-top:3px solid var(--teal)}
+  .chapter.setback{border-top-color:var(--red)}
+  .chapter .years{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft)}
+  .chapter h3{font-size:1.25rem;margin:6px 0 8px}
+  .chapter p{color:var(--soft);font-size:.98rem}
+  .chapter p + p{margin-top:8px}
+
+  /* ---------- Charts (dark panels on the light page) ---------- */
+  .chart-card{
+    background:
+      radial-gradient(760px 340px at 88% -80px, rgba(46,196,178,.14), transparent 60%),
+      radial-gradient(640px 320px at -5% 110%, rgba(217,169,74,.10), transparent 55%),
+      linear-gradient(165deg,#10233c 0%,var(--dark-2) 100%);
+    border:1px solid #1d3550;color:var(--dark-ink);padding:30px;
+    box-shadow:0 18px 44px rgba(9,20,35,.35);
+  }
+  .chart-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+  .chart-head h3{font-size:1.3rem;color:#fdf8ec}
+  .toggle{display:inline-flex;border:1px solid var(--dark-line);border-radius:999px;overflow:hidden;background:rgba(255,255,255,.05)}
+  .toggle button{border:0;background:transparent;padding:9px 16px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--dark-muted);transition:background .2s,color .2s,transform .15s}
+  .toggle button:hover{color:#fff}
+  .toggle button:active{transform:scale(.97)}
+  .toggle button[aria-pressed="true"]{background:linear-gradient(160deg,var(--gold-bright),#d9a94a);color:#1a1405;font-weight:700}
+  .chart-note{font-size:.92rem;color:var(--dark-soft);margin-top:14px}
+  .chart-note strong{color:var(--amber-bright)}
+  svg{width:100%;height:auto;display:block}
+  .axis{stroke:rgba(220,232,244,.6);stroke-width:1.2}
+  .grid{stroke:rgba(201,214,228,.16);stroke-width:1}
+  .tick{font-size:13px;fill:#b9c9da}
+  .bar-label{font-size:15px;font-weight:700;fill:#ffffff}
+  .bar{fill:#1fb3a4}
+  .bar.assumed{fill:url(#hatchAmber);stroke:var(--amber-bright);stroke-width:1.8}
+  .bar.profit{fill:#3ecf8e}
+  .bar.loss{fill:#ff8a70}
+  .missing-box{fill:rgba(240,189,99,.07);stroke:rgba(240,189,99,.7);stroke-width:1.4;stroke-dasharray:6 4}
+  .missing-text{font-size:12.5px;fill:var(--amber-bright);font-weight:700;letter-spacing:.08em}
+  /* Bars are visible by default. Animation (Web Animations API) only
+     enhances; if it never runs, the final chart is already on screen. */
+  .anim-bar{transform-box:fill-box;transform-origin:50% 100%;
+    transition:y .65s ease,height .65s ease}
+  .anim-bar.grow-down{transform-origin:50% 0%}
+  .anim-label{transition:y .65s ease}
+
+  /* ---------- 3D revenue chart (drag to rotate) ---------- */
+  .chart3d-wrap{position:relative}
+  #revenue-canvas-3d{width:100%;height:460px;display:block;cursor:grab;
+    touch-action:pan-y;border-radius:12px;
+    background:radial-gradient(680px 320px at 50% 0%,rgba(46,196,178,.10),transparent 65%)}
+  #revenue-canvas-3d:active{cursor:grabbing}
+  .drag-hint{text-align:center;font-size:.88rem;color:var(--dark-muted);margin-top:8px;letter-spacing:.02em}
+  .hidden-view{display:none!important}
+  @media (max-width:820px){#revenue-canvas-3d{height:380px}}
+
+
+  /* ---------- CSS-only toggles (work even if JavaScript is blocked) ----------
+     Hidden radio inputs hold the state; labels are the visible buttons;
+     :checked sibling selectors show/hide the pre-rendered chart panels.
+     JavaScript, when it runs, only enhances (draggable 3D canvas). */
+  .rev-radio{position:absolute;opacity:0;width:1px;height:1px;overflow:hidden}
+  .toggle label{padding:9px 16px;font-size:.88rem;cursor:pointer;color:var(--dark-muted);
+    transition:background .2s,color .2s;user-select:none}
+  .toggle label:hover{color:#fff}
+  #view-2d:checked ~ .chart-head label[for="view-2d"],
+  #view-3d:checked ~ .chart-head label[for="view-3d"],
+  #mode-corrected:checked ~ .chart-head label[for="mode-corrected"],
+  #mode-asfiled:checked ~ .chart-head label[for="mode-asfiled"]{
+    background:linear-gradient(160deg,var(--gold-bright),#d9a94a);color:#1a1405;font-weight:700}
+  #view-2d:focus-visible ~ .chart-head label[for="view-2d"],
+  #view-3d:focus-visible ~ .chart-head label[for="view-3d"],
+  #mode-corrected:focus-visible ~ .chart-head label[for="mode-corrected"],
+  #mode-asfiled:focus-visible ~ .chart-head label[for="mode-asfiled"]{
+    outline:2px solid var(--gold-bright);outline-offset:-2px}
+  .rev-panel{display:none}
+  #view-2d:checked ~ #mode-corrected:checked ~ .rev-panels #panel-2d-corrected{display:block}
+  #view-2d:checked ~ #mode-asfiled:checked ~ .rev-panels #panel-2d-asfiled{display:block}
+  #view-3d:checked ~ #mode-corrected:checked ~ .rev-panels #panel-3d-corrected{display:block}
+  #view-3d:checked ~ #mode-asfiled:checked ~ .rev-panels #panel-3d-asfiled{display:block}
+  /* When JS runs and the canvas works, it replaces the static 3D panels. */
+  .js-on #view-3d:checked ~ #mode-corrected:checked ~ .rev-panels #panel-3d-corrected,
+  .js-on #view-3d:checked ~ #mode-asfiled:checked ~ .rev-panels #panel-3d-asfiled{display:none}
+  .js-on #view-3d:checked ~ .rev-panels #revenue-3d{display:block}
+  #revenue-3d{display:none}
+  .note-asfiled{display:none}
+  #mode-asfiled:checked ~ .note-corrected{display:none}
+  #mode-asfiled:checked ~ .note-asfiled{display:block}
+
+  /* ---------- Table (light) ---------- */
+  .table-scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:640px}
+  th,td{text-align:right;padding:11px 12px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--soft)}
+  td strong{color:var(--ink)}
+  th:first-child,td:first-child{text-align:left}
+  td.notes,th.notes{text-align:left;white-space:normal;min-width:180px;color:var(--muted);font-size:.9rem}
+  thead th{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border-bottom:2px solid var(--line-gold)}
+  tbody tr:nth-child(even){background:#faf5ea}
+  tbody tr:hover{background:rgba(14,124,123,.06)}
+  tr.missing td{color:var(--amber);background:var(--amber-bg);font-style:italic}
+  .neg{color:var(--red);font-weight:600}
+  .pos{color:var(--green);font-weight:600}
+  .badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;border-radius:999px;padding:2px 9px;vertical-align:middle}
+  .badge.amber{background:var(--amber-bg);color:var(--amber);border:1px solid #e3c184}
+  .badge.grey{background:#eef1f4;color:#4a5a6c;border:1px solid #d3dbe3}
+  .badge.red{background:var(--red-bg);color:var(--red);border:1px solid #e8b3a7}
+
+  /* ---------- Timeline (light) ---------- */
+  .timeline{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid rgba(169,122,28,.35)}
+  .event{position:relative;padding:0 0 24px}
+  .event:last-child{padding-bottom:4px}
+  .event::before{content:"";position:absolute;left:-37px;top:5px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--teal)}
+  .event.warn::before{border-color:var(--amber);background:var(--amber-bg)}
+  .event .when{font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-soft)}
+  .event h3{font-size:1.08rem;margin:2px 0 4px;font-family:inherit;color:var(--ink)}
+  .event p{color:var(--soft);font-size:.95rem;max-width:70ch}
+  .callout{background:var(--amber-bg);border:1px solid #e3c184;border-radius:12px;padding:13px 16px;margin-top:10px;font-size:.93rem;max-width:70ch;color:var(--soft)}
+  .callout strong{color:var(--amber)}
+
+  /* ---------- Data problems (light cards) ---------- */
+  .problems{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .problem{padding:22px}
+  .problem .top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .problem h3{font-size:1.05rem;font-family:inherit;color:var(--ink)}
+  .problem .n{font-family:Georgia,serif;color:rgba(169,122,28,.55);font-size:1.35rem;line-height:1}
+  .problem p{font-size:.92rem;color:var(--soft);margin-top:8px}
+  .problem p strong{color:var(--gold)}
+  .sev{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 10px;white-space:nowrap}
+  .sev.high{background:var(--red-bg);color:var(--red);border:1px solid #e8b3a7}
+  .sev.med{background:var(--amber-bg);color:var(--amber);border:1px solid #e3c184}
+  .sev.low{background:#eef1f4;color:#4a5a6c;border:1px solid #d3dbe3}
+
+  /* ---------- People / ownership (light) ---------- */
+  .two-col{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .two-col h3{font-size:1.15rem;margin-bottom:8px}
+  .two-col p{font-size:.96rem;color:var(--soft)}
+  .two-col p strong{color:var(--ink)}
+  .two-col p + p{margin-top:8px}
+
+  /* ---------- Method (dark accent card) ---------- */
+  .dark-card{background:linear-gradient(165deg,#10233c 0%,var(--dark-2) 100%);
+    border:1px solid #1d3550;color:var(--dark-soft)}
+  .dark-card p{color:var(--dark-soft)}
+
+  footer{margin-top:60px;background:var(--dark-2);border-top:3px solid var(--gold-bright);color:var(--dark-muted);padding:38px 0 46px;font-size:.9rem}
+  footer h3{color:#fdf8ec;font-size:1.1rem;margin-bottom:10px}
+  footer p{max-width:78ch}
+  footer p + p{margin-top:8px}
+
+  /* ---------- Motion: enhancement only ----------
+     Nothing is hidden by CSS. JS animates from the visible final state
+     with the Web Animations API when elements scroll into view; if JS,
+     IntersectionObserver or WAAPI fail, everything stays visible. */
+  .card,.kpi{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+  .card:hover,.kpi:hover{transform:translateY(-3px);border-color:rgba(169,122,28,.5)}
+  .chart-card:hover{border-color:rgba(232,196,124,.55)}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    .card:hover,.kpi:hover{transform:none}
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:820px){
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .chapters,.problems,.two-col{grid-template-columns:1fr}
+    section{padding-top:36px}
+    .card{padding:19px}
+    .chart-card{padding:20px 14px}
+  }
+  @media (max-width:420px){
+    .kpis{grid-template-columns:1fr 1fr}
+    .kpi .num{font-size:1.45rem}
+    header{padding:44px 0 48px}
+  }
+
+  /* ---------- Print: light and ink-friendly ---------- */
+  @media print{
+    body{background:#fff}
+    header{background:#fff;color:var(--ink);border-bottom:2px solid var(--heading)}
+    header .kicker{color:var(--gold)}
+    header h1{color:var(--heading)} header .sub{color:var(--muted)}
+    .chip{border-color:#c9c0a6;color:var(--soft);background:#fff}
+    .chip.warn{border-color:#d9b26a;color:var(--amber);background:var(--amber-bg)}
+    .toggle{display:none}
+    #revenue-3d{display:none!important}
+    .rev-panel{display:none!important}
+    #panel-2d-corrected{display:block!important}
+    .note-asfiled{display:none!important}
+    .note-corrected{display:block!important}
+    .chart-card,.dark-card{background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+    .chart-head h3{color:var(--heading)}
+    .chart-note{color:var(--muted)} .chart-note strong{color:var(--amber)}
+    .tick{fill:#5b6a7a} .bar-label{fill:#17202b}
+    .bar{fill:#0e7c7b} .bar.profit{fill:#1e7d4f} .bar.loss{fill:#b3402e}
+    .bar.assumed{stroke:#9a5f0a}
+    .grid{stroke:#e2d8c2} .axis{stroke:#9aa7b5}
+    .missing-box{fill:#fdf0d8;stroke:#c99a3f} .missing-text{fill:#9a5f0a}
+    .dark-card p{color:var(--soft)}
+    .card,.kpi{box-shadow:none}
+    footer{background:#fff;color:var(--muted)}
+    footer h3{color:var(--heading)}
+    .card:hover,.kpi:hover{transform:none;box-shadow:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="kicker">A company's story · From public filings, 2016–2025</p>
+    <h1>Tarangini Packaging Private Limited</h1>
+    <p class="sub">In nine years this packaging company grew from a first-year loss on ₹18&nbsp;lakh of revenue to ₹11.25&nbsp;crore of revenue at a 9% profit margin — through fresh capital, a bank loan, one loss-making year, a change of director, and one year whose accounts are simply missing. Here is the story, with every data problem shown rather than hidden.</p>
+    <div class="meta">
+      <span class="chip">Incorporated 11 July 2016</span>
+      <span class="chip">19 filing records reviewed</span>
+      <span class="chip">8 of 9 years of accounts available</span>
+      <span class="chip warn">12 data problems found — see below</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <!-- Headline numbers -->
+  <div class="kpis" aria-label="Headline numbers">
+    <div class="kpi"><div class="num">₹11.25<small> cr</small></div><div class="lab">Revenue in 2024-25, the latest filed year</div></div>
+    <div class="kpi"><div class="num">61×</div><div class="lab">Revenue growth since the first year (₹18.4 lakh, a part-year)</div></div>
+    <div class="kpi"><div class="num">9.1%</div><div class="lab">Profit margin in 2024-25, up from −16.8% in year one</div></div>
+    <div class="kpi"><div class="num">₹1.02<small> cr</small></div><div class="lab">Profit in 2024-25 — the first year above ₹1 crore</div></div>
+  </div>
+
+  <!-- The story -->
+  <section id="story">
+    <p class="kicker">The story in one minute</p>
+    <h2>Four chapters</h2>
+    <p class="lede">Everything below is built only from the filings supplied for this exercise. Where the record is silent or contradictory, the page says so instead of filling the gap.</p>
+    <div class="chapters">
+      <article class="card chapter">
+        <p class="years">2016 – 2019 · Starting up</p>
+        <h3>Two founders, a loss, then rapid growth</h3>
+        <p>Meera Joshi and Arvind Rao incorporated the company in July 2016 with ₹1 lakh of capital. The first year was a part-year (about eight and a half months): ₹18.4 lakh of revenue and a ₹3.1 lakh loss.</p>
+        <p>Then growth was steep — revenue rose more than five-fold to ₹96.4 lakh in 2017-18 and again to ₹2.15 crore in 2018-19, with the margin improving from −16.8% to +8.5%. In February 2019 the company raised ₹45 lakh by allotting 15,000 shares at ₹300 per share.</p>
+      </article>
+      <article class="card chapter setback">
+        <p class="years">2019 – 2021 · The setback</p>
+        <h3>A large loan, a loss-making year, a missing year</h3>
+        <p>In January 2020 the company registered a ₹1.2 crore bank loan — about 56% of the previous year's entire revenue. That year (2019-20) revenue slipped 8% to ₹1.98 crore and the company lost ₹22.6 lakh, an −11.4% margin. The filings do not say why, and this page does not guess.</p>
+        <p>In December 2020 Arvind Rao left the board and Farah Khan joined the same day. The 2020-21 accounts are missing from the record entirely, so nobody can say from these filings when the recovery began.</p>
+      </article>
+      <article class="card chapter">
+        <p class="years">2021 – 2023 · Recovery</p>
+        <h3>Revenue doubles, margins stabilise</h3>
+        <p>By 2021-22 revenue had reached ₹4.13 crore — more than double the 2019-20 figure across the two-year gap — with a ₹29.8 lakh profit. Those accounts were later revised (revenue up ₹10 lakh, profit down ₹1.7 lakh); this page uses the revised figures throughout.</p>
+        <p>In 2022-23 revenue grew a further 55% to ₹6.38 crore at an 8.5% margin, and the shareholder count had risen from 2 to 5 — although the filings supplied explain only one share allotment, in 2019.</p>
+      </article>
+      <article class="card chapter">
+        <p class="years">2023 – 2025 · Steady scale</p>
+        <h3>Past ₹10 crore, margin near 9%</h3>
+        <p>Growth continued at 40% in 2023-24 (₹8.91 crore) and 26% in 2024-25 (₹11.25 crore), with profit reaching ₹1.02 crore and the margin edging up to 9.1%. The 2023-24 figure carries an assumption: the filing labels it “lakhs”, which cannot be right — see the toggle on the chart and Problem 5 below.</p>
+        <p>The pattern of the last four filed years is consistent: strong double-digit growth with a stable 7–9% margin.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Revenue chart -->
+  <section id="revenue">
+    <p class="kicker">The numbers</p>
+    <h2>Revenue and profit, year by year</h2>
+    <p class="lede">All figures are normalised to one unit (₹ crore for revenue, ₹ lakh for profit) because the filings mix rupees, lakhs and crores. The missing 2020-21 year is shown as a gap, not interpolated.</p>
+
+    <div class="card chart-card" id="revenue-card">
+      <!-- Toggle state lives in these radio inputs so the switches work
+           with pure CSS, even where JavaScript is blocked. -->
+      <input class="rev-radio" type="radio" name="rev-view" id="view-2d" checked>
+      <input class="rev-radio" type="radio" name="rev-view" id="view-3d">
+      <input class="rev-radio" type="radio" name="rev-mode" id="mode-corrected" checked>
+      <input class="rev-radio" type="radio" name="rev-mode" id="mode-asfiled">
+      <div class="chart-head">
+        <h3>Revenue (₹ crore)</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <div class="toggle" role="group" aria-label="Chart view">
+            <label for="view-2d">2D view</label>
+            <label for="view-3d">3D view</label>
+          </div>
+          <div class="toggle" role="group" aria-label="2023-24 unit interpretation">
+            <label for="mode-corrected">2023-24 as crores (corrected)</label>
+            <label for="mode-asfiled">2023-24 as filed (lakhs)</label>
+          </div>
+        </div>
+      </div>
+      <div class="rev-panels">
+        <div class="rev-panel" id="panel-2d-corrected"><svg viewBox="0 0 960 480" role="img" aria-label="Bar chart of revenue by financial year, with 2020-21 missing"><defs><pattern id="hatchAmber" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+          <rect width="7" height="7" fill="rgba(240,189,99,.30)"></rect><line x1="0" y1="0" x2="0" y2="7" stroke="#f0bd63" stroke-width="2.4"></line>
+        </pattern></defs><line class="grid" x1="58" y1="432" x2="944" y2="432"></line>
+          <text class="tick" x="50" y="436" text-anchor="end">0</text><line class="grid" x1="58" y1="366.6666666666667" x2="944" y2="366.6666666666667"></line>
+          <text class="tick" x="50" y="370.6666666666667" text-anchor="end">2</text><line class="grid" x1="58" y1="301.33333333333337" x2="944" y2="301.33333333333337"></line>
+          <text class="tick" x="50" y="305.33333333333337" text-anchor="end">4</text><line class="grid" x1="58" y1="236" x2="944" y2="236"></line>
+          <text class="tick" x="50" y="240" text-anchor="end">6</text><line class="grid" x1="58" y1="170.66666666666669" x2="944" y2="170.66666666666669"></line>
+          <text class="tick" x="50" y="174.66666666666669" text-anchor="end">8</text><line class="grid" x1="58" y1="105.33333333333331" x2="944" y2="105.33333333333331"></line>
+          <text class="tick" x="50" y="109.33333333333331" text-anchor="end">10</text><line class="grid" x1="58" y1="40" x2="944" y2="40"></line>
+          <text class="tick" x="50" y="44" text-anchor="end">12</text><text class="tick" x="50" y="26" text-anchor="end">₹ cr</text><rect class="bar anim-bar" data-fy="2016-17" style="--d:0ms" x="76.70444444444445" y="425.9893333333333" width="61.035555555555554" height="6.010666666666666" rx="5">
+              <title>2016-17: ₹0.18 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2016-17" style="--d:0ms" x="107.22222222222223" y="417.9893333333333" text-anchor="middle">0.18</text><text class="tick" x="107.22222222222223" y="454" text-anchor="middle">2016-17</text><rect class="bar anim-bar" data-fy="2017-18" style="--d:70ms" x="175.1488888888889" y="400.5093333333333" width="61.035555555555554" height="31.49066666666667" rx="5">
+              <title>2017-18: ₹0.96 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2017-18" style="--d:70ms" x="205.66666666666669" y="392.5093333333333" text-anchor="middle">0.96</text><text class="tick" x="205.66666666666669" y="454" text-anchor="middle">2017-18</text><rect class="bar anim-bar" data-fy="2018-19" style="--d:140ms" x="273.5933333333333" y="361.86466666666666" width="61.035555555555554" height="70.13533333333334" rx="5">
+              <title>2018-19: ₹2.15 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2018-19" style="--d:140ms" x="304.1111111111111" y="353.86466666666666" text-anchor="middle">2.15</text><text class="tick" x="304.1111111111111" y="454" text-anchor="middle">2018-19</text><rect class="bar anim-bar" data-fy="2019-20" style="--d:210ms" x="372.03777777777776" y="367.222" width="61.035555555555554" height="64.778" rx="5">
+              <title>2019-20: ₹1.98 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2019-20" style="--d:210ms" x="402.55555555555554" y="359.222" text-anchor="middle">1.98</text><text class="tick" x="402.55555555555554" y="454" text-anchor="middle">2019-20</text><rect class="missing-box" x="470.4822222222222" y="58" width="61.035555555555554" height="374" rx="6"></rect>
+            <text class="missing-text" x="501" y="236" text-anchor="middle" transform="rotate(-90 501 236)">NO ACCOUNTS FILED</text><text class="tick" x="501" y="454" text-anchor="middle">2020-21</text><rect class="bar anim-bar" data-fy="2021-22" style="--d:350ms" x="568.9266666666666" y="297.1193333333333" width="61.035555555555554" height="134.88066666666666" rx="5">
+              <title>2021-22: ₹4.13 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2021-22" style="--d:350ms" x="599.4444444444443" y="289.1193333333333" text-anchor="middle">4.13</text><text class="tick" x="599.4444444444443" y="454" text-anchor="middle">2021-22</text><rect class="bar anim-bar" data-fy="2022-23" style="--d:420ms" x="667.3711111111111" y="223.58666666666667" width="61.035555555555554" height="208.41333333333333" rx="5">
+              <title>2022-23: ₹6.38 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2022-23" style="--d:420ms" x="697.8888888888888" y="215.58666666666667" text-anchor="middle">6.38</text><text class="tick" x="697.8888888888888" y="454" text-anchor="middle">2022-23</text><rect class="bar anim-bar assumed" data-fy="2023-24" style="--d:490ms" x="765.8155555555555" y="140.94" width="61.035555555555554" height="291.06" rx="5">
+              <title>2023-24: ₹8.91 cr (unit corrected — see Problem 5)</title></rect>
+            <text class="bar-label anim-label" data-fy="2023-24" style="--d:490ms" x="796.3333333333333" y="132.94" text-anchor="middle">8.91*</text><text class="tick" x="796.3333333333333" y="454" text-anchor="middle">2023-24</text><rect class="bar anim-bar" data-fy="2024-25" style="--d:560ms" x="864.26" y="64.63066666666668" width="61.035555555555554" height="367.3693333333333" rx="5">
+              <title>2024-25: ₹11.25 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2024-25" style="--d:560ms" x="894.7777777777777" y="56.630666666666684" text-anchor="middle">11.25</text><text class="tick" x="894.7777777777777" y="454" text-anchor="middle">2024-25</text><line class="axis" x1="58" y1="432" x2="944" y2="432"></line></svg></div>
+        <div class="rev-panel" id="panel-2d-asfiled"><svg viewBox="0 0 960 480" role="img" aria-label="Bar chart of revenue by financial year, with 2020-21 missing"><defs><pattern id="hatchAmber" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+          <rect width="7" height="7" fill="rgba(240,189,99,.30)"></rect><line x1="0" y1="0" x2="0" y2="7" stroke="#f0bd63" stroke-width="2.4"></line>
+        </pattern></defs><line class="grid" x1="58" y1="432" x2="944" y2="432"></line>
+          <text class="tick" x="50" y="436" text-anchor="end">0</text><line class="grid" x1="58" y1="366.6666666666667" x2="944" y2="366.6666666666667"></line>
+          <text class="tick" x="50" y="370.6666666666667" text-anchor="end">2</text><line class="grid" x1="58" y1="301.33333333333337" x2="944" y2="301.33333333333337"></line>
+          <text class="tick" x="50" y="305.33333333333337" text-anchor="end">4</text><line class="grid" x1="58" y1="236" x2="944" y2="236"></line>
+          <text class="tick" x="50" y="240" text-anchor="end">6</text><line class="grid" x1="58" y1="170.66666666666669" x2="944" y2="170.66666666666669"></line>
+          <text class="tick" x="50" y="174.66666666666669" text-anchor="end">8</text><line class="grid" x1="58" y1="105.33333333333331" x2="944" y2="105.33333333333331"></line>
+          <text class="tick" x="50" y="109.33333333333331" text-anchor="end">10</text><line class="grid" x1="58" y1="40" x2="944" y2="40"></line>
+          <text class="tick" x="50" y="44" text-anchor="end">12</text><text class="tick" x="50" y="26" text-anchor="end">₹ cr</text><rect class="bar anim-bar" data-fy="2016-17" style="--d:0ms" x="76.70444444444445" y="425.9893333333333" width="61.035555555555554" height="6.010666666666666" rx="5">
+              <title>2016-17: ₹0.18 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2016-17" style="--d:0ms" x="107.22222222222223" y="417.9893333333333" text-anchor="middle">0.18</text><text class="tick" x="107.22222222222223" y="454" text-anchor="middle">2016-17</text><rect class="bar anim-bar" data-fy="2017-18" style="--d:70ms" x="175.1488888888889" y="400.5093333333333" width="61.035555555555554" height="31.49066666666667" rx="5">
+              <title>2017-18: ₹0.96 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2017-18" style="--d:70ms" x="205.66666666666669" y="392.5093333333333" text-anchor="middle">0.96</text><text class="tick" x="205.66666666666669" y="454" text-anchor="middle">2017-18</text><rect class="bar anim-bar" data-fy="2018-19" style="--d:140ms" x="273.5933333333333" y="361.86466666666666" width="61.035555555555554" height="70.13533333333334" rx="5">
+              <title>2018-19: ₹2.15 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2018-19" style="--d:140ms" x="304.1111111111111" y="353.86466666666666" text-anchor="middle">2.15</text><text class="tick" x="304.1111111111111" y="454" text-anchor="middle">2018-19</text><rect class="bar anim-bar" data-fy="2019-20" style="--d:210ms" x="372.03777777777776" y="367.222" width="61.035555555555554" height="64.778" rx="5">
+              <title>2019-20: ₹1.98 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2019-20" style="--d:210ms" x="402.55555555555554" y="359.222" text-anchor="middle">1.98</text><text class="tick" x="402.55555555555554" y="454" text-anchor="middle">2019-20</text><rect class="missing-box" x="470.4822222222222" y="58" width="61.035555555555554" height="374" rx="6"></rect>
+            <text class="missing-text" x="501" y="236" text-anchor="middle" transform="rotate(-90 501 236)">NO ACCOUNTS FILED</text><text class="tick" x="501" y="454" text-anchor="middle">2020-21</text><rect class="bar anim-bar" data-fy="2021-22" style="--d:350ms" x="568.9266666666666" y="297.1193333333333" width="61.035555555555554" height="134.88066666666666" rx="5">
+              <title>2021-22: ₹4.13 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2021-22" style="--d:350ms" x="599.4444444444443" y="289.1193333333333" text-anchor="middle">4.13</text><text class="tick" x="599.4444444444443" y="454" text-anchor="middle">2021-22</text><rect class="bar anim-bar" data-fy="2022-23" style="--d:420ms" x="667.3711111111111" y="223.58666666666667" width="61.035555555555554" height="208.41333333333333" rx="5">
+              <title>2022-23: ₹6.38 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2022-23" style="--d:420ms" x="697.8888888888888" y="215.58666666666667" text-anchor="middle">6.38</text><text class="tick" x="697.8888888888888" y="454" text-anchor="middle">2022-23</text><rect class="bar anim-bar" data-fy="2023-24" style="--d:490ms" x="765.8155555555555" y="429.09" width="61.035555555555554" height="2.91" rx="5">
+              <title>2023-24: ₹0.09 cr (as filed: 8.91 lakhs)</title></rect>
+            <text class="bar-label anim-label" data-fy="2023-24" style="--d:490ms" x="796.3333333333333" y="421.09" text-anchor="middle">0.09</text><text class="tick" x="796.3333333333333" y="454" text-anchor="middle">2023-24</text><rect class="bar anim-bar" data-fy="2024-25" style="--d:560ms" x="864.26" y="64.63066666666668" width="61.035555555555554" height="367.3693333333333" rx="5">
+              <title>2024-25: ₹11.25 cr</title></rect>
+            <text class="bar-label anim-label" data-fy="2024-25" style="--d:560ms" x="894.7777777777777" y="56.630666666666684" text-anchor="middle">11.25</text><text class="tick" x="894.7777777777777" y="454" text-anchor="middle">2024-25</text><line class="axis" x1="58" y1="432" x2="944" y2="432"></line></svg></div>
+        <div class="rev-panel" id="panel-3d-corrected"><svg viewBox="0 0 960 480" role="img" aria-label="3D bar chart of revenue by financial year, with 2020-21 missing"><line class="grid" x1="58" y1="420" x2="884" y2="420"/><line class="grid" x1="73" y1="430" x2="899" y2="430"/><line class="grid" x1="88" y1="440" x2="914" y2="440"/><line class="grid" x1="103" y1="450" x2="929" y2="450"/><line class="grid" x1="118" y1="460" x2="944" y2="460"/><text class="tick" x="58" y="30">Revenue (₹ crore) — 3D view</text><polygon points="136.22,414.94 156.22,401.94 156.22,407 136.22,420" fill="#155e55"/><rect x="78.22" y="414.94" width="58" height="5.06" fill="#1fb3a4"><title>2016-17: ₹0.18 cr</title></rect><polygon points="78.22,414.94 98.22,401.94 156.22,401.94 136.22,414.94" fill="#35c4b2"/><text class="bar-label" x="117.22" y="393.94" text-anchor="middle">0.18</text><text class="tick" x="117.22" y="454" text-anchor="middle">2016-17</text><polygon points="234.67,393.49 254.67,380.49 254.67,407 234.67,420" fill="#155e55"/><rect x="176.67" y="393.49" width="58" height="26.51" fill="#1fb3a4"><title>2017-18: ₹0.96 cr</title></rect><polygon points="176.67,393.49 196.67,380.49 254.67,380.49 234.67,393.49" fill="#35c4b2"/><text class="bar-label" x="215.67" y="372.49" text-anchor="middle">0.96</text><text class="tick" x="215.67" y="454" text-anchor="middle">2017-18</text><polygon points="333.11,360.9575 353.11,347.9575 353.11,407 333.11,420" fill="#155e55"/><rect x="275.11" y="360.9575" width="58" height="59.042500000000004" fill="#1fb3a4"><title>2018-19: ₹2.15 cr</title></rect><polygon points="275.11,360.9575 295.11,347.9575 353.11,347.9575 333.11,360.9575" fill="#35c4b2"/><text class="bar-label" x="314.11" y="339.9575" text-anchor="middle">2.15</text><text class="tick" x="314.11" y="454" text-anchor="middle">2018-19</text><polygon points="431.56,365.4675 451.56,352.4675 451.56,407 431.56,420" fill="#155e55"/><rect x="373.56" y="365.4675" width="58" height="54.532500000000006" fill="#1fb3a4"><title>2019-20: ₹1.98 cr</title></rect><polygon points="373.56,365.4675 393.56,352.4675 451.56,352.4675 431.56,365.4675" fill="#35c4b2"/><text class="bar-label" x="412.56" y="344.4675" text-anchor="middle">1.98</text><text class="tick" x="412.56" y="454" text-anchor="middle">2019-20</text><rect class="missing-box" x="472.0" y="300" width="58" height="120" rx="4"/><polygon class="missing-box" points="472.0,300 492.0,287 550.0,287 530.0,300"/><text class="missing-text" x="501" y="278" text-anchor="middle">missing</text><text class="tick" x="511.0" y="454" text-anchor="middle">2020-21</text><polygon points="628.44,306.4525 648.44,293.4525 648.44,407 628.44,420" fill="#155e55"/><rect x="570.44" y="306.4525" width="58" height="113.54749999999999" fill="#1fb3a4"><title>2021-22: ₹4.13 cr</title></rect><polygon points="570.44,306.4525 590.44,293.4525 648.44,293.4525 628.44,306.4525" fill="#35c4b2"/><text class="bar-label" x="609.44" y="285.4525" text-anchor="middle">4.13</text><text class="tick" x="609.44" y="454" text-anchor="middle">2021-22</text><polygon points="726.89,244.55 746.89,231.55 746.89,407 726.89,420" fill="#155e55"/><rect x="668.89" y="244.55" width="58" height="175.45" fill="#1fb3a4"><title>2022-23: ₹6.38 cr</title></rect><polygon points="668.89,244.55 688.89,231.55 746.89,231.55 726.89,244.55" fill="#35c4b2"/><text class="bar-label" x="707.89" y="223.55" text-anchor="middle">6.38</text><text class="tick" x="707.89" y="454" text-anchor="middle">2022-23</text><polygon points="825.33,174.975 845.33,161.975 845.33,407 825.33,420" fill="#a8741f"/><rect x="767.33" y="174.975" width="58" height="245.025" fill="#d99a35"><title>2023-24: ₹8.91 cr (unit corrected — see Problem 5)</title></rect><polygon points="767.33,174.975 787.33,161.975 845.33,161.975 825.33,174.975" fill="#f2c877"/><text class="bar-label" x="806.33" y="153.975" text-anchor="middle">8.91*</text><text class="tick" x="806.33" y="454" text-anchor="middle">2023-24</text><polygon points="923.78,110.73500000000001 943.78,97.73500000000001 943.78,407 923.78,420" fill="#155e55"/><rect x="865.78" y="110.73500000000001" width="58" height="309.265" fill="#1fb3a4"><title>2024-25: ₹11.25 cr</title></rect><polygon points="865.78,110.73500000000001 885.78,97.73500000000001 943.78,97.73500000000001 923.78,110.73500000000001" fill="#35c4b2"/><text class="bar-label" x="904.78" y="89.73500000000001" text-anchor="middle">11.25</text><text class="tick" x="904.78" y="454" text-anchor="middle">2024-25</text></svg>
+          <p class="drag-hint">3D view · 2020-21 has no accounts (dashed placeholder) · amber bar = 2023-24 unit correction</p>
+        </div>
+        <div class="rev-panel" id="panel-3d-asfiled"><svg viewBox="0 0 960 480" role="img" aria-label="3D bar chart of revenue by financial year, with 2020-21 missing"><line class="grid" x1="58" y1="420" x2="884" y2="420"/><line class="grid" x1="73" y1="430" x2="899" y2="430"/><line class="grid" x1="88" y1="440" x2="914" y2="440"/><line class="grid" x1="103" y1="450" x2="929" y2="450"/><line class="grid" x1="118" y1="460" x2="944" y2="460"/><text class="tick" x="58" y="30">Revenue (₹ crore) — 3D view</text><polygon points="136.22,414.94 156.22,401.94 156.22,407 136.22,420" fill="#155e55"/><rect x="78.22" y="414.94" width="58" height="5.06" fill="#1fb3a4"><title>2016-17: ₹0.18 cr</title></rect><polygon points="78.22,414.94 98.22,401.94 156.22,401.94 136.22,414.94" fill="#35c4b2"/><text class="bar-label" x="117.22" y="393.94" text-anchor="middle">0.18</text><text class="tick" x="117.22" y="454" text-anchor="middle">2016-17</text><polygon points="234.67,393.49 254.67,380.49 254.67,407 234.67,420" fill="#155e55"/><rect x="176.67" y="393.49" width="58" height="26.51" fill="#1fb3a4"><title>2017-18: ₹0.96 cr</title></rect><polygon points="176.67,393.49 196.67,380.49 254.67,380.49 234.67,393.49" fill="#35c4b2"/><text class="bar-label" x="215.67" y="372.49" text-anchor="middle">0.96</text><text class="tick" x="215.67" y="454" text-anchor="middle">2017-18</text><polygon points="333.11,360.9575 353.11,347.9575 353.11,407 333.11,420" fill="#155e55"/><rect x="275.11" y="360.9575" width="58" height="59.042500000000004" fill="#1fb3a4"><title>2018-19: ₹2.15 cr</title></rect><polygon points="275.11,360.9575 295.11,347.9575 353.11,347.9575 333.11,360.9575" fill="#35c4b2"/><text class="bar-label" x="314.11" y="339.9575" text-anchor="middle">2.15</text><text class="tick" x="314.11" y="454" text-anchor="middle">2018-19</text><polygon points="431.56,365.4675 451.56,352.4675 451.56,407 431.56,420" fill="#155e55"/><rect x="373.56" y="365.4675" width="58" height="54.532500000000006" fill="#1fb3a4"><title>2019-20: ₹1.98 cr</title></rect><polygon points="373.56,365.4675 393.56,352.4675 451.56,352.4675 431.56,365.4675" fill="#35c4b2"/><text class="bar-label" x="412.56" y="344.4675" text-anchor="middle">1.98</text><text class="tick" x="412.56" y="454" text-anchor="middle">2019-20</text><rect class="missing-box" x="472.0" y="300" width="58" height="120" rx="4"/><polygon class="missing-box" points="472.0,300 492.0,287 550.0,287 530.0,300"/><text class="missing-text" x="501" y="278" text-anchor="middle">missing</text><text class="tick" x="511.0" y="454" text-anchor="middle">2020-21</text><polygon points="628.44,306.4525 648.44,293.4525 648.44,407 628.44,420" fill="#155e55"/><rect x="570.44" y="306.4525" width="58" height="113.54749999999999" fill="#1fb3a4"><title>2021-22: ₹4.13 cr</title></rect><polygon points="570.44,306.4525 590.44,293.4525 648.44,293.4525 628.44,306.4525" fill="#35c4b2"/><text class="bar-label" x="609.44" y="285.4525" text-anchor="middle">4.13</text><text class="tick" x="609.44" y="454" text-anchor="middle">2021-22</text><polygon points="726.89,244.55 746.89,231.55 746.89,407 726.89,420" fill="#155e55"/><rect x="668.89" y="244.55" width="58" height="175.45" fill="#1fb3a4"><title>2022-23: ₹6.38 cr</title></rect><polygon points="668.89,244.55 688.89,231.55 746.89,231.55 726.89,244.55" fill="#35c4b2"/><text class="bar-label" x="707.89" y="223.55" text-anchor="middle">6.38</text><text class="tick" x="707.89" y="454" text-anchor="middle">2022-23</text><polygon points="825.33,417 845.33,404 845.33,407 825.33,420" fill="#155e55"/><rect x="767.33" y="417" width="58" height="3" fill="#1fb3a4"><title>2023-24: ₹0.09 cr</title></rect><polygon points="767.33,417 787.33,404 845.33,404 825.33,417" fill="#35c4b2"/><text class="bar-label" x="806.33" y="396" text-anchor="middle">0.09</text><text class="tick" x="806.33" y="454" text-anchor="middle">2023-24</text><polygon points="923.78,110.73500000000001 943.78,97.73500000000001 943.78,407 923.78,420" fill="#155e55"/><rect x="865.78" y="110.73500000000001" width="58" height="309.265" fill="#1fb3a4"><title>2024-25: ₹11.25 cr</title></rect><polygon points="865.78,110.73500000000001 885.78,97.73500000000001 943.78,97.73500000000001 923.78,110.73500000000001" fill="#35c4b2"/><text class="bar-label" x="904.78" y="89.73500000000001" text-anchor="middle">11.25</text><text class="tick" x="904.78" y="454" text-anchor="middle">2024-25</text></svg>
+          <p class="drag-hint">3D view · 2020-21 has no accounts (dashed placeholder) · 2023-24 shown as filed (₹8.91 lakh)</p>
+        </div>
+        <div id="revenue-3d" class="chart3d-wrap">
+          <canvas id="revenue-canvas-3d" role="img" aria-label="Interactive 3D bar chart of revenue by financial year. Drag to rotate. 2020-21 is missing and shown as an empty dashed placeholder."></canvas>
+          <p class="drag-hint">Drag to rotate the chart · 2020-21 has no accounts (dashed placeholder) · amber bar = 2023-24 unit correction</p>
+        </div>
+      </div>
+      <p class="chart-note note-corrected"><strong>Assumption flagged:</strong> the 2023-24 filing says “8.91 lakhs”. Taken literally that is a 98.6% revenue collapse, followed by a 126-fold rebound the next year — while the profit margin stays a perfectly normal 8.6%. The only sensible reading is that the unit label is wrong and the figures are crores. Use the toggle to see both readings; nothing has been silently rewritten.</p>
+      <p class="chart-note note-asfiled"><strong>As filed:</strong> 2023-24 revenue of ₹8.91 lakh is the tiny bar at 0.09 — smaller than the company's part-year first year, between ₹6.38 crore and ₹11.25 crore. This is why the unit label, not the number, is treated as the error. The profit chart and table keep the corrected reading, marked with an asterisk.</p>
+    </div>
+
+    <div class="card chart-card" style="margin-top:14px">
+      <div class="chart-head"><h3>Profit / (loss) (₹ lakh) and margin</h3></div>
+      <div id="profit-chart"><svg viewBox="0 0 960 430" role="img" aria-label="Bar chart of profit and loss by financial year, with 2020-21 missing"><line class="grid" x1="58" y1="382" x2="944" y2="382"></line>
+          <text class="tick" x="50" y="386" text-anchor="end">-40</text><line class="axis" x1="58" y1="297" x2="944" y2="297"></line>
+          <text class="tick" x="50" y="301" text-anchor="end">0</text><line class="grid" x1="58" y1="212" x2="944" y2="212"></line>
+          <text class="tick" x="50" y="216" text-anchor="end">40</text><line class="grid" x1="58" y1="127" x2="944" y2="127"></line>
+          <text class="tick" x="50" y="131" text-anchor="end">80</text><line class="grid" x1="58" y1="42" x2="944" y2="42"></line>
+          <text class="tick" x="50" y="46" text-anchor="end">120</text><text class="tick" x="50" y="26" text-anchor="end">₹ lakh</text><rect class="bar anim-bar loss grow-down" data-fy="2016-17" style="--d:0ms" x="76.70444444444445" y="297" width="61.035555555555554" height="6.587499999999977" rx="5" >
+              <title>2016-17: profit ₹-3.1 L, margin -16.8%</title></rect><text class="bar-label anim-label" style="--d:0ms" x="107.22222222222223" y="329.5875" text-anchor="middle">-3.1</text>
+            <text class="tick anim-label" style="--d:0ms" x="107.22222222222223" y="316.5875" text-anchor="middle">-16.8%</text><text class="tick" x="107.22222222222223" y="404" text-anchor="middle">2016-17</text><rect class="bar anim-bar profit" data-fy="2017-18" style="--d:70ms" x="175.1488888888889" y="288.2875" width="61.035555555555554" height="8.712499999999977" rx="5" >
+              <title>2017-18: profit ₹4.1 L, margin 4.3%</title></rect><text class="bar-label anim-label" style="--d:70ms" x="205.66666666666669" y="268.2875" text-anchor="middle">4.1</text>
+            <text class="tick anim-label" style="--d:70ms" x="205.66666666666669" y="281.2875" text-anchor="middle">4.3%</text><text class="tick" x="205.66666666666669" y="404" text-anchor="middle">2017-18</text><rect class="bar anim-bar profit" data-fy="2018-19" style="--d:140ms" x="273.5933333333333" y="258.325" width="61.035555555555554" height="38.67500000000001" rx="5" >
+              <title>2018-19: profit ₹18.2 L, margin 8.5%</title></rect><text class="bar-label anim-label" style="--d:140ms" x="304.1111111111111" y="238.325" text-anchor="middle">18.2</text>
+            <text class="tick anim-label" style="--d:140ms" x="304.1111111111111" y="251.325" text-anchor="middle">8.5%</text><text class="tick" x="304.1111111111111" y="404" text-anchor="middle">2018-19</text><rect class="bar anim-bar loss grow-down" data-fy="2019-20" style="--d:210ms" x="372.03777777777776" y="297" width="61.035555555555554" height="48.02499999999998" rx="5" >
+              <title>2019-20: profit ₹-22.6 L, margin -11.4%</title></rect><text class="bar-label anim-label" style="--d:210ms" x="402.55555555555554" y="371.025" text-anchor="middle">-22.6</text>
+            <text class="tick anim-label" style="--d:210ms" x="402.55555555555554" y="358.025" text-anchor="middle">-11.4%</text><text class="tick" x="402.55555555555554" y="404" text-anchor="middle">2019-20</text><rect class="missing-box" x="470.4822222222222" y="52" width="61.035555555555554" height="330" rx="6"></rect>
+            <text class="missing-text" x="501" y="212" text-anchor="middle" transform="rotate(-90 501 212)">NO ACCOUNTS FILED</text><text class="tick" x="501" y="404" text-anchor="middle">2020-21</text><rect class="bar anim-bar profit" data-fy="2021-22" style="--d:350ms" x="568.9266666666666" y="233.67499999999998" width="61.035555555555554" height="63.32500000000002" rx="5" >
+              <title>2021-22: profit ₹29.8 L, margin 7.2%</title></rect><text class="bar-label anim-label" style="--d:350ms" x="599.4444444444443" y="213.67499999999998" text-anchor="middle">29.8</text>
+            <text class="tick anim-label" style="--d:350ms" x="599.4444444444443" y="226.67499999999998" text-anchor="middle">7.2%</text><text class="tick" x="599.4444444444443" y="404" text-anchor="middle">2021-22</text><rect class="bar anim-bar profit" data-fy="2022-23" style="--d:420ms" x="667.3711111111111" y="182.25" width="61.035555555555554" height="114.75" rx="5" >
+              <title>2022-23: profit ₹54 L, margin 8.5%</title></rect><text class="bar-label anim-label" style="--d:420ms" x="697.8888888888888" y="162.25" text-anchor="middle">54.0</text>
+            <text class="tick anim-label" style="--d:420ms" x="697.8888888888888" y="175.25" text-anchor="middle">8.5%</text><text class="tick" x="697.8888888888888" y="404" text-anchor="middle">2022-23</text><rect class="bar anim-bar profit" data-fy="2023-24" style="--d:490ms" x="765.8155555555555" y="133.375" width="61.035555555555554" height="163.625" rx="5" stroke="#f0bd63" stroke-width="1.8" stroke-dasharray="5 3">
+              <title>2023-24: profit ₹77 L, margin 8.6% (unit corrected)</title></rect><text class="bar-label anim-label" style="--d:490ms" x="796.3333333333333" y="113.375" text-anchor="middle">77.0*</text>
+            <text class="tick anim-label" style="--d:490ms" x="796.3333333333333" y="126.375" text-anchor="middle">8.6%</text><text class="tick" x="796.3333333333333" y="404" text-anchor="middle">2023-24</text><rect class="bar anim-bar profit" data-fy="2024-25" style="--d:560ms" x="864.26" y="79.61250000000001" width="61.035555555555554" height="217.3875" rx="5" >
+              <title>2024-25: profit ₹102.3 L, margin 9.1%</title></rect><text class="bar-label anim-label" style="--d:560ms" x="894.7777777777777" y="59.61250000000001" text-anchor="middle">102.3</text>
+            <text class="tick anim-label" style="--d:560ms" x="894.7777777777777" y="72.61250000000001" text-anchor="middle">9.1%</text><text class="tick" x="894.7777777777777" y="404" text-anchor="middle">2024-25</text></svg></div>
+      <p class="chart-note">Margin = reported profit ÷ revenue. The filings do not state whether “profit” is profit after tax or an operating figure, so it is shown exactly as reported. Two loss years: the part-year start (2016-17) and 2019-20.</p>
+    </div>
+  </section>
+
+  <!-- Table -->
+  <section id="table">
+    <p class="kicker">The record</p>
+    <h2>Year-by-year table</h2>
+    <p class="lede">One row per financial year, normalised. Growth is year-on-year except across the missing year, where it is labelled as a two-year change.</p>
+    <div class="card table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Financial year</th><th>Revenue (₹ lakh)</th><th>Revenue (₹ cr)</th>
+            <th>Profit (₹ lakh)</th><th>Margin</th><th>Revenue growth</th><th class="notes">Notes</th>
+          </tr>
+        </thead>
+        <tbody id="data-table"><tr>
+      <td><strong>2016-17</strong> <span class="badge grey">Part-year</span></td>
+      <td>18.4</td>
+      <td>0.18</td>
+      <td class="neg">-3.1</td>
+      <td class="neg">-16.8%</td>
+      <td>—</td>
+      <td class="notes">Part-year (incorporated 11 Jul 2016). Filed in rupees; converted.</td></tr><tr>
+      <td><strong>2017-18</strong></td>
+      <td>96.4</td>
+      <td>0.96</td>
+      <td class="">4.1</td>
+      <td class="">4.3%</td>
+      <td><span class="pos">+424%</span></td>
+      <td class="notes">First full year.</td></tr><tr>
+      <td><strong>2018-19</strong></td>
+      <td>214.7</td>
+      <td>2.15</td>
+      <td class="">18.2</td>
+      <td class="">8.5%</td>
+      <td><span class="pos">+123%</span></td>
+      <td class="notes">Duplicate filing in source (same ID S1081); counted once.</td></tr><tr>
+      <td><strong>2019-20</strong></td>
+      <td>198.3</td>
+      <td>1.98</td>
+      <td class="neg">-22.6</td>
+      <td class="neg">-11.4%</td>
+      <td><span class="neg">-8%</span></td>
+      <td class="notes">Loss year. Accounts filed late, 12 Jan 2021.</td></tr><tr class="missing"><td>2020-21</td><td colspan="5">No accounts in the supplied filings</td>
+               <td class="notes">No accounts in the supplied filings.</td></tr><tr>
+      <td><strong>2021-22</strong> <span class="badge grey">Revised</span></td>
+      <td>412.9</td>
+      <td>4.13</td>
+      <td class="">29.8</td>
+      <td class="">7.2%</td>
+      <td><span class="pos">+108%</span> (2 yrs)</td>
+      <td class="notes">Revised accounts (15 Dec 2022) supersede originals (₹402.9L / ₹31.5L).</td></tr><tr>
+      <td><strong>2022-23</strong></td>
+      <td>638</td>
+      <td>6.38</td>
+      <td class="">54.0</td>
+      <td class="">8.5%</td>
+      <td><span class="pos">+55%</span></td>
+      <td class="notes">Filed in crores (6.38 / 0.54); converted to lakh.</td></tr><tr>
+      <td><strong>2023-24</strong> <span class="badge amber">Unit corrected*</span></td>
+      <td>891</td>
+      <td>8.91</td>
+      <td class="">77.0</td>
+      <td class="">8.6%</td>
+      <td><span class="pos">+40%</span></td>
+      <td class="notes">Unit assumed to be crores, not lakhs as labelled. See Problem 5.</td></tr><tr>
+      <td><strong>2024-25</strong></td>
+      <td>1,124.6</td>
+      <td>11.25</td>
+      <td class="">102.3</td>
+      <td class="">9.1%</td>
+      <td><span class="pos">+26%</span></td>
+      <td class="notes">Latest filed year.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <p class="kicker">Key events</p>
+    <h2>Timeline</h2>
+    <p class="lede">Events sorted by their filed date — the source file is not in chronological order. One event cannot be true as dated and is flagged where it sits.</p>
+    <div class="card">
+      <div class="timeline">
+        <div class="event">
+          <p class="when">11 July 2016</p>
+          <h3>Incorporation</h3>
+          <p>Tarangini Packaging Private Limited is incorporated with ₹1,00,000 capital. First directors: Meera Joshi and Arvind Rao. Two shareholders.</p>
+        </div>
+        <div class="event">
+          <p class="when">15 February 2019</p>
+          <h3>₹45 lakh raised</h3>
+          <p>15,000 shares allotted, raising ₹45,00,000 — an implied ₹300 per share. This is the only share allotment in the supplied filings.</p>
+        </div>
+        <div class="event warn">
+          <p class="when">30 June 2019 · Date as filed</p>
+          <h3>“Loan repaid” — ₹1.2 crore <span class="badge amber">Impossible date</span></h3>
+          <p>A filing records a ₹1,20,00,000 loan from Sample Bank as repaid on this date.</p>
+          <div class="callout"><strong>Warning:</strong> the loan itself was not registered until 20 January 2020 — almost seven months <em>after</em> this repayment date. A loan cannot be repaid before it exists, so either the repayment date or the registration date is wrong. The record's ID sequence also sits among late-2022 filings, which suggests the date may be a data-entry error. This page does not treat the repayment as an established fact; it needs verification against the charge register.</div>
+        </div>
+        <div class="event">
+          <p class="when">20 January 2020</p>
+          <h3>₹1.2 crore bank loan registered</h3>
+          <p>A loan of ₹1,20,00,000 from Sample Bank is registered — roughly 56% of the previous year's revenue, and 2.7 times the equity raised in 2019. The 2019-20 accounts that follow show the company's worst year: revenue down 8%, loss of ₹22.6 lakh, filed late (12 January 2021, versus the usual October pattern).</p>
+        </div>
+        <div class="event warn">
+          <p class="when">2020-21</p>
+          <h3>Accounts missing <span class="badge amber">Gap in record</span></h3>
+          <p>No accounts for 2020-21 appear in the supplied filings. Every chart and table on this page leaves the year empty rather than estimating it.</p>
+        </div>
+        <div class="event">
+          <p class="when">2 December 2020</p>
+          <h3>Board change</h3>
+          <p>Arvind Rao, a founding director, leaves the board. Farah Khan joins as a director on the same day. Meera Joshi continues. The filings give no reason, and none is inferred here.</p>
+        </div>
+        <div class="event">
+          <p class="when">15 December 2022</p>
+          <h3>2021-22 accounts revised</h3>
+          <p>Revised accounts replace the originals filed that October: revenue ₹402.9 lakh → ₹412.9 lakh (+₹10 lakh), profit ₹31.5 lakh → ₹29.8 lakh (−₹1.7 lakh). All figures on this page use the revised version.</p>
+        </div>
+        <div class="event">
+          <p class="when">28 November 2023</p>
+          <h3>Five shareholders</h3>
+          <p>The 2022-23 annual return shows 5 shareholders, up from 2 in 2017-18. With annual returns missing for the intervening years and only one allotment on record, how the register grew cannot be traced from these filings.</p>
+        </div>
+        <div class="event">
+          <p class="when">30 October 2025</p>
+          <h3>Latest accounts: 2024-25</h3>
+          <p>Revenue ₹11.25 crore, profit ₹1.02 crore, margin 9.1% — the strongest year in the record.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- People & ownership -->
+  <section id="people">
+    <p class="kicker">People and ownership</p>
+    <h2>Who runs it, who owns it</h2>
+    <div class="two-col">
+      <div class="card">
+        <h3>Directors</h3>
+        <p><strong>Meera Joshi</strong> — founding director, on the board throughout the record.</p>
+        <p><strong>Arvind Rao</strong> — founding director, left 2 December 2020.</p>
+        <p><strong>Farah Khan</strong> — joined 2 December 2020, the day Rao left.</p>
+        <p>The recovery years (2021-22 onwards) all fall under the Joshi–Khan board, but with 2020-21 accounts missing, the filings cannot prove the change caused the turnaround — only that it preceded the first filed recovery year.</p>
+      </div>
+      <div class="card">
+        <h3>Shareholders and capital</h3>
+        <p>Capital at incorporation was ₹1 lakh. In February 2019 the company raised a further ₹45 lakh (15,000 shares at an implied ₹300 each).</p>
+        <p>Shareholders numbered 2 in both 2016-17 and 2017-18, and 5 by 2022-23. Annual returns for 2018-19 to 2021-22 and 2023-24 onwards are absent, and no other allotment or transfer is in the supplied filings — so the move from 2 to 5 shareholders is unexplained by this record. The face value of the shares is also not stated, so ownership percentages cannot be calculated.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data problems -->
+  <section id="problems">
+    <p class="kicker">Trust, but verify</p>
+    <h2>Data problems found — and how each was handled</h2>
+    <p class="lede">The supplied file contains 19 records. Twelve problems were found in them. Each one is listed with the evidence and exactly what this page did about it, so a reader can disagree with a judgement and still use the numbers.</p>
+    <div class="problems" id="problem-list">
+    <article class="card problem">
+      <div class="top"><span class="n">01</span>
+      <span class="sev high">Changes the story</span></div>
+      <h3>2023-24 unit is mislabelled</h3><p>Filed as revenue 8.91 <em>lakhs</em> after ₹6.38 crore the year before — a 98.6% collapse, then a 126-fold rebound to ₹1,124.6 lakh. Yet the margin (8.6%) is perfectly in line with neighbouring years, because a unit error cancels out in a ratio. <strong>Handled:</strong> read as crores (₹8.91 cr / ₹0.77 cr), flagged with hatching, a badge and a toggle that restores the as-filed reading. Never silently rewritten.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">02</span>
+      <span class="sev high">Changes the story</span></div>
+      <h3>Loan repaid before it existed</h3><p>“Loan repaid” ₹1.2 crore is dated 30 Jun 2019; the loan was registered 20 Jan 2020. The repayment record's ID also sits among late-2022 filings, hinting the date is a data-entry error. <strong>Handled:</strong> shown in the timeline at its filed date with a warning; not presented as fact. Needs verification against the charge register.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">03</span>
+      <span class="sev high">Changes the story</span></div>
+      <h3>2020-21 accounts missing entirely</h3><p>No accounts for 2020-21 — the very year between the loss and the recovery. <strong>Handled:</strong> left as an explicit gap in both charts and the table; growth across it is labelled a two-year change. Nothing interpolated.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">04</span>
+      <span class="sev med">Would mislead if missed</span></div>
+      <h3>Mixed units across years</h3><p>2016-17 in rupees (18,40,000), most years in lakhs, 2022-23 in crores (6.38). Read naively, revenue appears to crash and explode. <strong>Handled:</strong> everything normalised to ₹ lakh (rupees ÷ 1,00,000; crores × 100) before any comparison.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">05</span>
+      <span class="sev med">Would mislead if missed</span></div>
+      <h3>Exact duplicate filing</h3><p>2018-19 accounts appear twice: same ID (S1081), same values, filed date written two ways (29/10/2019 and 2019-10-29). <strong>Handled:</strong> counted once; the duplicate is noted in the table.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">06</span>
+      <span class="sev med">Would mislead if missed</span></div>
+      <h3>2021-22 accounts revised</h3><p>Originals (Oct 2022): revenue ₹402.9L, profit ₹31.5L. Revised (15 Dec 2022): revenue ₹412.9L, profit ₹29.8L. <strong>Handled:</strong> revised figures used everywhere; the size and direction of the revision are stated, since profit was revised <em>down</em> while revenue went up.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">07</span>
+      <span class="sev med">Would mislead if missed</span></div>
+      <h3>Shareholders jump 2 → 5, unexplained</h3><p>Annual returns exist for only 3 of 9 years (2016-17, 2017-18, 2022-23). Shareholders rise from 2 to 5, but the only allotment on record is Feb 2019 (15,000 shares, ₹45 lakh). <strong>Handled:</strong> reported as an open question; no ownership percentages calculated, as share face value is not given.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">08</span>
+      <span class="sev med">Would mislead if missed</span></div>
+      <h3>Records out of chronological order</h3><p>In the source file, Dec 2020 director changes sit after Jan 2021 accounts, and the 2019 loan-repayment record sits among 2022 filings. <strong>Handled:</strong> everything re-sorted by filed date before analysis; ID sequence used as a cross-check (see Problem 2).</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">09</span>
+      <span class="sev low">Housekeeping</span></div>
+      <h3>Late filing for 2019-20</h3><p>Accounts for 2019-20 were filed 12 Jan 2021, while every other year follows an October pattern — and it is also the big loss year. <strong>Handled:</strong> flagged in the table and timeline; no motive inferred.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">10</span>
+      <span class="sev low">Housekeeping</span></div>
+      <h3>Inconsistent date formats</h3><p>Most dates are ISO (2019-10-29); one is DD/MM/YYYY (29/10/2019) — the duplicate record. <strong>Handled:</strong> parsed both, normalised to ISO internally.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">11</span>
+      <span class="sev low">Housekeeping</span></div>
+      <h3>First year is a part-year</h3><p>Incorporated 11 Jul 2016, so 2016-17 covers roughly eight and a half months. The 424% “growth” into 2017-18 is therefore not like-for-like. <strong>Handled:</strong> labelled part-year wherever the figure or its growth rate appears.</p>
+    </article>
+    <article class="card problem">
+      <div class="top"><span class="n">12</span>
+      <span class="sev low">Housekeeping</span></div>
+      <h3>“Profit” is undefined; no balance sheet</h3><p>The filings never say whether profit is after tax or operating, and supply no balance sheet, cash flow or expense lines. <strong>Handled:</strong> profit shown as reported, margin defined on the page, and the limits stated in the method section rather than papered over.</p>
+    </article></div>
+  </section>
+
+  <!-- Method -->
+  <section id="method">
+    <p class="kicker">Method and limits</p>
+    <h2>What this page can and cannot say</h2>
+    <div class="card dark-card">
+      <p>This story is built solely from the 19 supplied filing records for a fictional company; every figure in the source is made up, as the source itself states. Revenue and profit are the only financial lines supplied — there is no balance sheet, cash-flow statement, expense breakdown or debt schedule beyond the single loan — so nothing here speaks to liquidity, net worth or how profit was earned. “Profit” is shown as reported; the filings do not define it.</p>
+      <p style="margin-top:10px">Normalisation rules: rupees ÷ 1,00,000 and crores × 100 to reach ₹ lakh; duplicate records counted once; revised accounts supersede originals; the missing year is left empty; the one unit correction (2023-24) is flagged wherever it is used and can be switched off with the chart toggle. No figure has been interpolated, estimated or silently altered.</p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <h3>About this page</h3>
+    <p>Prepared as a take-home project: turning raw company filings into a one-minute story for a business owner, without hiding the flaws in the data. Charts are hand-drawn SVG generated from the data table in the page source — no external libraries, so the page works offline and on any static host.</p>
+    <p>Tarangini Packaging Private Limited and all figures are fictional, per the supplied data file.</p>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   DATA — one row per financial year, normalised to ₹ lakh.
+   Source: filings.json (19 records). Cleaning decisions are marked
+   inline so they can be explained and challenged.
+   ===================================================================== */
+const YEARS = [
+  { fy:"2016-17", revenue:18.4,   profit:-3.1,  note:"Part-year (incorporated 11 Jul 2016). Filed in rupees; converted." },
+  { fy:"2017-18", revenue:96.4,   profit:4.1,   note:"First full year." },
+  { fy:"2018-19", revenue:214.7,  profit:18.2,  note:"Duplicate filing in source (same ID S1081); counted once." },
+  { fy:"2019-20", revenue:198.3,  profit:-22.6, note:"Loss year. Accounts filed late, 12 Jan 2021." },
+  { fy:"2020-21", revenue:null,   profit:null,  note:"No accounts in the supplied filings." },
+  { fy:"2021-22", revenue:412.9,  profit:29.8,  note:"Revised accounts (15 Dec 2022) supersede originals (₹402.9L / ₹31.5L)." },
+  { fy:"2022-23", revenue:638.0,  profit:54.0,  note:"Filed in crores (6.38 / 0.54); converted to lakh." },
+  // 2023-24 is filed as "8.91 lakhs" — almost certainly crores mislabelled.
+  // `revenue`/`profit` hold the corrected reading; `asFiled` holds the literal one.
+  { fy:"2023-24", revenue:891.0,  profit:77.0,  asFiled:{revenue:8.91, profit:0.77},
+    note:"Unit assumed to be crores, not lakhs as labelled. See Problem 5." },
+  { fy:"2024-25", revenue:1124.6, profit:102.3, note:"Latest filed year." }
+];
+
+/* The twelve data problems, rendered as cards. */
+const PROBLEMS = [
+  { sev:"high", title:"2023-24 unit is mislabelled",
+    body:"Filed as revenue 8.91 <em>lakhs</em> after ₹6.38 crore the year before — a 98.6% collapse, then a 126-fold rebound to ₹1,124.6 lakh. Yet the margin (8.6%) is perfectly in line with neighbouring years, because a unit error cancels out in a ratio. <strong>Handled:</strong> read as crores (₹8.91 cr / ₹0.77 cr), flagged with hatching, a badge and a toggle that restores the as-filed reading. Never silently rewritten." },
+  { sev:"high", title:"Loan repaid before it existed",
+    body:"“Loan repaid” ₹1.2 crore is dated 30 Jun 2019; the loan was registered 20 Jan 2020. The repayment record's ID also sits among late-2022 filings, hinting the date is a data-entry error. <strong>Handled:</strong> shown in the timeline at its filed date with a warning; not presented as fact. Needs verification against the charge register." },
+  { sev:"high", title:"2020-21 accounts missing entirely",
+    body:"No accounts for 2020-21 — the very year between the loss and the recovery. <strong>Handled:</strong> left as an explicit gap in both charts and the table; growth across it is labelled a two-year change. Nothing interpolated." },
+  { sev:"med", title:"Mixed units across years",
+    body:"2016-17 in rupees (18,40,000), most years in lakhs, 2022-23 in crores (6.38). Read naively, revenue appears to crash and explode. <strong>Handled:</strong> everything normalised to ₹ lakh (rupees ÷ 1,00,000; crores × 100) before any comparison." },
+  { sev:"med", title:"Exact duplicate filing",
+    body:"2018-19 accounts appear twice: same ID (S1081), same values, filed date written two ways (29/10/2019 and 2019-10-29). <strong>Handled:</strong> counted once; the duplicate is noted in the table." },
+  { sev:"med", title:"2021-22 accounts revised",
+    body:"Originals (Oct 2022): revenue ₹402.9L, profit ₹31.5L. Revised (15 Dec 2022): revenue ₹412.9L, profit ₹29.8L. <strong>Handled:</strong> revised figures used everywhere; the size and direction of the revision are stated, since profit was revised <em>down</em> while revenue went up." },
+  { sev:"med", title:"Shareholders jump 2 → 5, unexplained",
+    body:"Annual returns exist for only 3 of 9 years (2016-17, 2017-18, 2022-23). Shareholders rise from 2 to 5, but the only allotment on record is Feb 2019 (15,000 shares, ₹45 lakh). <strong>Handled:</strong> reported as an open question; no ownership percentages calculated, as share face value is not given." },
+  { sev:"med", title:"Records out of chronological order",
+    body:"In the source file, Dec 2020 director changes sit after Jan 2021 accounts, and the 2019 loan-repayment record sits among 2022 filings. <strong>Handled:</strong> everything re-sorted by filed date before analysis; ID sequence used as a cross-check (see Problem 2)." },
+  { sev:"low", title:"Late filing for 2019-20",
+    body:"Accounts for 2019-20 were filed 12 Jan 2021, while every other year follows an October pattern — and it is also the big loss year. <strong>Handled:</strong> flagged in the table and timeline; no motive inferred." },
+  { sev:"low", title:"Inconsistent date formats",
+    body:"Most dates are ISO (2019-10-29); one is DD/MM/YYYY (29/10/2019) — the duplicate record. <strong>Handled:</strong> parsed both, normalised to ISO internally." },
+  { sev:"low", title:"First year is a part-year",
+    body:"Incorporated 11 Jul 2016, so 2016-17 covers roughly eight and a half months. The 424% “growth” into 2017-18 is therefore not like-for-like. <strong>Handled:</strong> labelled part-year wherever the figure or its growth rate appears." },
+  { sev:"low", title:"“Profit” is undefined; no balance sheet",
+    body:"The filings never say whether profit is after tax or operating, and supply no balance sheet, cash flow or expense lines. <strong>Handled:</strong> profit shown as reported, margin defined on the page, and the limits stated in the method section rather than papered over." }
+];
+
+/* ---------- Formatting helpers ---------- */
+const fmtCr  = lakh => "₹" + (lakh/100).toFixed(2) + " cr";
+const fmtL   = lakh => "₹" + lakh.toLocaleString("en-IN",{maximumFractionDigits:1}) + " L";
+const margin = d => (d.profit/d.revenue*100);
+
+/* ---------- Revenue chart (hand-rolled SVG, no libraries) ---------- */
+let corrected = true; // current reading of the 2023-24 unit
+
+function chartWidth(id){
+  const box = document.getElementById(id);
+  const w = box && box.clientWidth ? box.clientWidth : 960;
+  return Math.max(320, Math.min(960, w));
+}
+function revenueChartSVG(useCorrected, W){
+  // Render at the container's real width: a fixed 960-wide SVG shrinks
+  // labels to ~5px on a phone. Here fonts stay ~13-15px at any size.
+  const small=W<560;
+  const H=small?420:480,padL=small?42:58,padR=16,padT=40,padB=48;
+  const plotW=W-padL-padR, plotH=H-padT-padB;
+  const values = YEARS.map(d => d.revenue===null ? null
+    : (!useCorrected && d.asFiled) ? d.asFiled.revenue : d.revenue);
+  const max = 1200; // ₹ lakh, fixed scale so the toggle comparison is honest
+  const step = plotW/YEARS.length, barW = Math.min(78, step*0.62);
+  const y = v => padT + plotH - (v/max)*plotH;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart of revenue by financial year, with 2020-21 missing">`;
+  s += `<defs><pattern id="hatchAmber" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+          <rect width="7" height="7" fill="rgba(240,189,99,.30)"></rect><line x1="0" y1="0" x2="0" y2="7" stroke="#f0bd63" stroke-width="2.4"></line>
+        </pattern></defs>`;
+  // gridlines every ₹2 crore (=200 lakh)
+  for(let g=0; g<=max; g+=200){
+    s += `<line class="grid" x1="${padL}" y1="${y(g)}" x2="${W-padR}" y2="${y(g)}"></line>
+          <text class="tick" x="${padL-8}" y="${y(g)+4}" text-anchor="end">${g/100}</text>`;
+  }
+  s += `<text class="tick" x="${padL-8}" y="${padT-14}" text-anchor="end">₹ cr</text>`;
+  YEARS.forEach((d,i)=>{
+    const cx = padL + step*i + step/2, x = cx - barW/2;
+    if(values[i]===null){
+      s += `<rect class="missing-box" x="${x}" y="${padT+18}" width="${barW}" height="${plotH-18}" rx="6"></rect>
+            <text class="missing-text" x="${cx}" y="${padT+plotH/2}" text-anchor="middle" transform="rotate(-90 ${cx} ${padT+plotH/2})">NO ACCOUNTS FILED</text>`;
+    } else {
+      const assumed = useCorrected && d.asFiled;
+      const h = Math.max(2,(values[i]/max)*plotH);
+      s += `<rect class="bar anim-bar${assumed?' assumed':''}" data-fy="${d.fy}" style="--d:${i*70}ms" x="${x}" y="${y(values[i])}" width="${barW}" height="${h}" rx="5">
+              <title>${d.fy}: ${fmtCr(values[i])}${assumed?' (unit corrected — see Problem 5)':''}</title></rect>
+            <text class="bar-label anim-label" data-fy="${d.fy}" style="--d:${i*70}ms" x="${cx}" y="${y(values[i])-8}" text-anchor="middle">${(values[i]/100).toFixed(2)}${assumed?'*':''}</text>`;
+    }
+    s += `<text class="tick" x="${cx}" y="${H-padB+22}" text-anchor="middle">${small ? d.fy.slice(2) : d.fy}</text>`;
+  });
+  s += `<line class="axis" x1="${padL}" y1="${y(0)}" x2="${W-padR}" y2="${y(0)}"></line></svg>`;
+  return s;
+}
+function revenueChart(){
+  // Both variants are pre-rendered in the HTML (so the CSS toggle works
+  // with no JavaScript at all); JS only re-renders them at the real
+  // container width for crisp labels on phones.
+  const card = document.getElementById("revenue-card");
+  const W = Math.max(320, Math.min(960, (card && card.clientWidth ? card.clientWidth - 60 : 960)));
+  document.getElementById("panel-2d-corrected").innerHTML = revenueChartSVG(true, W);
+  document.getElementById("panel-2d-asfiled").innerHTML = revenueChartSVG(false, W);
+}
+
+/* ---------- Profit chart (diverging bars + margin labels) ---------- */
+function profitChart(){
+  const W=chartWidth("profit-chart"), small=W<560;
+  const H=small?380:430,padL=small?42:58,padR=16,padT=42,padB=48;
+  const plotW=W-padL-padR, plotH=H-padT-padB;
+  const max=120, min=-40; // ₹ lakh
+  const y = v => padT + ((max-v)/(max-min))*plotH;
+  const step = plotW/YEARS.length, barW = Math.min(78, step*0.62);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart of profit and loss by financial year, with 2020-21 missing">`;
+  for(let g=min; g<=max; g+=40){
+    s += `<line class="${g===0?'axis':'grid'}" x1="${padL}" y1="${y(g)}" x2="${W-padR}" y2="${y(g)}"></line>
+          <text class="tick" x="${padL-8}" y="${y(g)+4}" text-anchor="end">${g}</text>`;
+  }
+  s += `<text class="tick" x="${padL-8}" y="${padT-16}" text-anchor="end">₹ lakh</text>`;
+  YEARS.forEach((d,i)=>{
+    const cx = padL + step*i + step/2, x = cx - barW/2;
+    if(d.profit===null){
+      s += `<rect class="missing-box" x="${x}" y="${padT+10}" width="${barW}" height="${plotH-10}" rx="6"></rect>
+            <text class="missing-text" x="${cx}" y="${padT+plotH/2}" text-anchor="middle" transform="rotate(-90 ${cx} ${padT+plotH/2})">NO ACCOUNTS FILED</text>`;
+    } else {
+      const top = Math.min(y(d.profit), y(0)), h = Math.abs(y(d.profit)-y(0));
+      const assumed = !!d.asFiled;
+      s += `<rect class="bar anim-bar ${d.profit>=0?'profit':'loss grow-down'}" data-fy="${d.fy}" style="--d:${i*70}ms" x="${x}" y="${top}" width="${barW}" height="${Math.max(2,h)}" rx="5" ${assumed?'stroke="#f0bd63" stroke-width="1.8" stroke-dasharray="5 3"':''}>
+              <title>${d.fy}: profit ${fmtL(d.profit)}, margin ${margin(d).toFixed(1)}%${assumed?' (unit corrected)':''}</title></rect>`;
+      const labelY = d.profit>=0 ? y(d.profit)-20 : y(d.profit)+26;
+      const marginY = d.profit>=0 ? y(d.profit)-7 : y(d.profit)+13;
+      s += `<text class="bar-label anim-label" style="--d:${i*70}ms" x="${cx}" y="${labelY}" text-anchor="middle">${d.profit.toFixed(1)}${assumed?'*':''}</text>
+            <text class="tick anim-label" style="--d:${i*70}ms" x="${cx}" y="${marginY}" text-anchor="middle">${margin(d).toFixed(1)}%</text>`;
+    }
+    s += `<text class="tick" x="${cx}" y="${H-padB+22}" text-anchor="middle">${small ? d.fy.slice(2) : d.fy}</text>`;
+  });
+  s += `</svg>`;
+  document.getElementById("profit-chart").innerHTML = s;
+}
+
+/* ---------- Year-by-year table ---------- */
+function renderTable(){
+  let prev = null, prevFy = null, rows = "";
+  YEARS.forEach(d=>{
+    if(d.revenue===null){
+      rows += `<tr class="missing"><td>${d.fy}</td><td colspan="5">No accounts in the supplied filings</td>
+               <td class="notes">${d.note}</td></tr>`;
+      return; // keep prev, so the next growth figure spans the gap and is labelled
+    }
+    let growth = "—";
+    if(prev!==null){
+      const g = (d.revenue/prev-1)*100;
+      const span = (prevFy==="2019-20" && d.fy==="2021-22") ? " (2 yrs)" : "";
+      growth = `<span class="${g>=0?'pos':'neg'}">${g>=0?'+':''}${g.toFixed(0)}%</span>${span}`;
+    }
+    const badges =
+      (d.fy==="2021-22" ? ' <span class="badge grey">Revised</span>' : "") +
+      (d.asFiled ? ' <span class="badge amber">Unit corrected*</span>' : "") +
+      (d.fy==="2016-17" ? ' <span class="badge grey">Part-year</span>' : "");
+    rows += `<tr>
+      <td><strong>${d.fy}</strong>${badges}</td>
+      <td>${d.revenue.toLocaleString("en-IN",{maximumFractionDigits:1})}</td>
+      <td>${(d.revenue/100).toFixed(2)}</td>
+      <td class="${d.profit<0?'neg':''}">${d.profit.toFixed(1)}</td>
+      <td class="${margin(d)<0?'neg':''}">${margin(d).toFixed(1)}%</td>
+      <td>${growth}</td>
+      <td class="notes">${d.note}</td></tr>`;
+    prev = d.revenue; prevFy = d.fy;
+  });
+  document.getElementById("data-table").innerHTML = rows;
+}
+
+/* ---------- Data-problem cards ---------- */
+function renderProblems(){
+  document.getElementById("problem-list").innerHTML = PROBLEMS.map((p,i)=>`
+    <article class="card problem">
+      <div class="top"><span class="n">${String(i+1).padStart(2,"0")}</span>
+      <span class="sev ${p.sev}">${p.sev==="high"?"Changes the story":p.sev==="med"?"Would mislead if missed":"Housekeeping"}</span></div>
+      <h3>${p.title}</h3><p>${p.body}</p>
+    </article>`).join("");
+}
+
+/* ---------- Toggle: corrected vs as-filed 2023-24 ----------
+   State lives in radio inputs (#mode-corrected / #mode-asfiled) so the
+   switch works with pure CSS when JavaScript is blocked. JS mirrors the
+   radio state for the draggable 3D canvas and the bar transition. */
+const modeCorrectedRadio = document.getElementById("mode-corrected");
+const modeAsfiledRadio = document.getElementById("mode-asfiled");
+function setMode(useCorrected){
+  corrected = useCorrected;
+  modeCorrectedRadio.checked = useCorrected;
+  modeAsfiledRadio.checked = !useCorrected;
+  if(view3d) draw3D();
+}
+modeCorrectedRadio.addEventListener("change", ()=>setMode(true));
+modeAsfiledRadio.addEventListener("change", ()=>setMode(false));
+
+
+
+/* =====================================================================
+   3D REVENUE CHART — hand-rolled, no libraries.
+   Idea in simple words: each bar is a box with 8 corners in 3D space
+   (x = year, y = height, z = depth). Dragging changes two angles —
+   yaw (spin left/right) and pitch (tilt up/down). Every corner is
+   rotated by those angles with basic trigonometry, then flattened
+   onto the 2D canvas (orthographic projection). Faces are painted
+   far-to-near (painter's algorithm) so nearer bars cover farther ones.
+   ===================================================================== */
+const view2dRadio = document.getElementById("view-2d");
+const view3dRadio = document.getElementById("view-3d");
+const chart3dBox = document.getElementById("revenue-3d");
+const canvas3d = document.getElementById("revenue-canvas-3d");
+let view3d = false;
+let yaw = -0.5, pitch = 0.42;          // rest angle: labels readable
+let velYaw = 0, velPitch = 0, inertiaId = null;
+
+function setView(use3d){
+  view3d = use3d;
+  view2dRadio.checked = !use3d;
+  view3dRadio.checked = use3d;
+  if(use3d){
+    // Only swap the static 3D panel for the draggable canvas if the
+    // canvas actually draws; otherwise the static 3D stays visible.
+    if(draw3D()) document.getElementById("revenue-card").classList.add("js-on");
+  }
+}
+view2dRadio.addEventListener("change", ()=>setView(false));
+view3dRadio.addEventListener("change", ()=>setView(true));
+
+function project(x, y, z, scale, cx, cy){
+  // Rotate around vertical axis (yaw), then tilt (pitch), then flatten.
+  const cyaw = Math.cos(yaw), syaw = Math.sin(yaw);
+  const x1 = x*cyaw - z*syaw;
+  const z1 = x*syaw + z*cyaw;
+  const cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const y2 = y*cp - z1*sp;
+  const z2 = y*sp + z1*cp;
+  return { sx: cx + x1*scale, sy: cy - y2*scale, depth: z2 };
+}
+
+function draw3D(){
+  if(!canvas3d || !view3d) return false;
+  const dpr = window.devicePixelRatio || 1;
+  const w = canvas3d.clientWidth || (chart3dBox.parentElement ? chart3dBox.parentElement.clientWidth : 0);
+  const h = canvas3d.clientHeight || 460;
+  if(!w || !h) return false;
+  if(canvas3d.width !== Math.round(w*dpr)){ canvas3d.width = w*dpr; canvas3d.height = h*dpr; }
+  let ctx = null;
+  try{ ctx = canvas3d.getContext("2d"); }catch(e){ ctx = null; }
+  if(!ctx) return false; // static 3D panel remains visible
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.clearRect(0,0,w,h);
+  const scale = Math.min(w/11.5, h/6.2);
+  const cx = w/2, cy = h*0.78;
+  const values = YEARS.map(d => d.revenue===null ? null
+    : (!corrected && d.asFiled) ? d.asFiled.revenue : d.revenue);
+  const maxV = 1200, maxH = 4.3, bw = 0.72, bd = 0.72;
+
+  // Ground grid
+  ctx.strokeStyle = "rgba(201,214,228,.22)"; ctx.lineWidth = 1;
+  for(let gx=-5.2; gx<=5.21; gx+=1.15){
+    const a=project(gx,0,-0.9,scale,cx,cy), b=project(gx,0,0.9,scale,cx,cy);
+    ctx.beginPath(); ctx.moveTo(a.sx,a.sy); ctx.lineTo(b.sx,b.sy); ctx.stroke();
+  }
+  [-0.9,0,0.9].forEach(gz=>{
+    const a=project(-5.2,0,gz,scale,cx,cy), b=project(5.2,0,gz,scale,cx,cy);
+    ctx.beginPath(); ctx.moveTo(a.sx,a.sy); ctx.lineTo(b.sx,b.sy); ctx.stroke();
+  });
+
+  const shades = {
+    teal:  ["#35c4b2","#1f8a7d","#155e55"],
+    amber: ["#f2c877","#d99a35","#a8741f"]
+  };
+  const bars = YEARS.map((d,i)=>{
+    const x = (i-4)*1.15;
+    const missing = values[i]===null;
+    const height = missing ? 0.55 : Math.max(0.05, values[i]/maxV*maxH);
+    const x0=x-bw/2, x1=x+bw/2, z0=-bd/2, z1=bd/2, y0=0, y1=height;
+    const c = {
+      a:project(x0,y0,z0,scale,cx,cy), b:project(x1,y0,z0,scale,cx,cy),
+      c:project(x1,y0,z1,scale,cx,cy), d:project(x0,y0,z1,scale,cx,cy),
+      e:project(x0,y1,z0,scale,cx,cy), f:project(x1,y1,z0,scale,cx,cy),
+      g:project(x1,y1,z1,scale,cx,cy), h:project(x0,y1,z1,scale,cx,cy)
+    };
+    const faces = [
+      {pts:[c.e,c.f,c.g,c.h], shade:0},              // top
+      {pts:[c.d,c.c,c.g,c.h], shade:1},              // front
+      {pts:[c.c,c.b,c.f,c.g], shade:2},              // right
+      {pts:[c.b,c.a,c.e,c.f], shade:2},              // back
+      {pts:[c.a,c.d,c.h,c.e], shade:1}               // left
+    ].map(f=>({...f, depth:f.pts.reduce((s,p)=>s+p.depth,0)/4}))
+     .sort((p,q)=>p.depth-q.depth);
+    return {d, i, x, missing, assumed: corrected && !!d.asFiled, height, corners:c, faces,
+            centreDepth: project(x,height/2,0,scale,cx,cy).depth};
+  }).sort((p,q)=>p.centreDepth-q.centreDepth); // far bars first
+
+  bars.forEach(bar=>{
+    bar.faces.forEach(face=>{
+      ctx.beginPath();
+      face.pts.forEach((p,j)=> j?ctx.lineTo(p.sx,p.sy):ctx.moveTo(p.sx,p.sy));
+      ctx.closePath();
+      if(bar.missing){
+        ctx.fillStyle = "rgba(240,189,99,.07)"; ctx.fill();
+        ctx.setLineDash([5,4]); ctx.strokeStyle = "rgba(240,189,99,.75)"; ctx.stroke(); ctx.setLineDash([]);
+      } else {
+        ctx.fillStyle = shades[bar.assumed?"amber":"teal"][face.shade]; ctx.fill();
+        ctx.strokeStyle = "rgba(9,15,28,.35)"; ctx.stroke();
+      }
+    });
+  });
+
+  // Labels last, screen-aligned so they stay readable while rotating.
+  ctx.textAlign = "center";
+  YEARS.forEach((d,i)=>{
+    const x = (i-4)*1.15;
+    const missing = values[i]===null;
+    const height = missing ? 0.55 : Math.max(0.05, values[i]/maxV*maxH);
+    const top = project(x, height, 0, scale, cx, cy);
+    const base = project(x, 0, 0.75, scale, cx, cy);
+    ctx.font = "700 13px -apple-system,'Segoe UI',Roboto,Arial,sans-serif";
+    ctx.fillStyle = missing ? "#f0bd63" : "#ffffff";
+    ctx.fillText(missing ? "missing" : (values[i]/100).toFixed(2) + (corrected && d.asFiled ? "*" : ""),
+                 top.sx, top.sy - 8);
+    ctx.font = "12px -apple-system,'Segoe UI',Roboto,Arial,sans-serif";
+    ctx.fillStyle = "#b9c9da";
+    ctx.fillText(d.fy, base.sx, base.sy + 16);
+  });
+  ctx.font = "12px -apple-system,'Segoe UI',Roboto,Arial,sans-serif";
+  ctx.fillStyle = "#b9c9da"; ctx.textAlign = "left";
+  ctx.fillText("Revenue (₹ crore)", 10, 18);
+  return true;
+}
+
+/* Drag to rotate: mouse + touch via Pointer Events. touch-action:pan-y
+   in CSS means vertical swipes still scroll the page, horizontal drags
+   rotate the chart. */
+let dragging = false, lastX = 0, lastY = 0;
+canvas3d.addEventListener("pointerdown", e=>{
+  dragging = true; lastX = e.clientX; lastY = e.clientY;
+  velYaw = velPitch = 0;
+  if(inertiaId) cancelAnimationFrame(inertiaId);
+  try{ canvas3d.setPointerCapture(e.pointerId); }catch(err){}
+});
+canvas3d.addEventListener("pointermove", e=>{
+  if(!dragging) return;
+  const dx = e.clientX - lastX, dy = e.clientY - lastY;
+  lastX = e.clientX; lastY = e.clientY;
+  velYaw = dx * 0.005; velPitch = dy * 0.003;
+  yaw += velYaw;
+  pitch = Math.max(0.12, Math.min(1.15, pitch + velPitch));
+  draw3D();
+});
+function endDrag(){
+  if(!dragging) return;
+  dragging = false;
+  if(!motionOk) return; // reduced motion: no inertia glide
+  (function glide(){
+    velYaw *= 0.94; velPitch *= 0.94;
+    if(Math.abs(velYaw) < 0.0004 && Math.abs(velPitch) < 0.0004) return;
+    yaw += velYaw;
+    pitch = Math.max(0.12, Math.min(1.15, pitch + velPitch));
+    draw3D();
+    inertiaId = requestAnimationFrame(glide);
+  })();
+}
+canvas3d.addEventListener("pointerup", endDrag);
+canvas3d.addEventListener("pointercancel", endDrag);
+let resizeTimer = null;
+window.addEventListener("resize", ()=>{
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(()=>{
+    revenueChart(); profitChart();
+    if(view3d) draw3D();
+  }, 160);
+});
+
+/* =====================================================================
+   MOTION — chart grow-in, KPI count-up, scroll reveal.
+   Enhancement only: the page renders in its final, visible state first
+   (charts are even pre-rendered into the HTML), and animation is layered
+   on top with the Web Animations API. If JS, IntersectionObserver or
+   WAAPI fail, everything stays visible.
+   ===================================================================== */
+const motionOk = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+/* KPI count-up: animate to the exact displayed figure, then restore the
+   original markup so the final value is byte-identical. */
+const KPI_TARGETS = [
+  {value:11.25, decimals:2, prefix:"₹", suffix:" cr"},
+  {value:61,    decimals:0, prefix:"",  suffix:"×"},
+  {value:9.1,   decimals:1, prefix:"",  suffix:"%"},
+  {value:1.02,  decimals:2, prefix:"₹", suffix:" cr"}
+];
+function countUp(el, cfg){
+  const finalHTML = el.innerHTML, dur = 1300, t0 = performance.now();
+  (function frame(now){
+    const t = Math.min(1, (now - t0) / dur);
+    const eased = 1 - Math.pow(1 - t, 3); // ease-out cubic, no bounce
+    el.textContent = cfg.prefix + (cfg.value * eased).toFixed(cfg.decimals) + cfg.suffix;
+    if(t < 1) requestAnimationFrame(frame);
+    else el.innerHTML = finalHTML; // exact original figure/markup
+  })(t0);
+}
+
+function setupMotion(){
+  // Enhancement only: charts and content are already rendered visible.
+  // If IntersectionObserver or WAAPI are unavailable/broken (some in-app
+  // webviews), nothing is hidden and the final state simply stays.
+  if(!motionOk || !("IntersectionObserver" in window) || !Element.prototype.animate) return;
+
+  const growIO = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      growIO.unobserve(e.target);
+      e.target.querySelectorAll(".anim-bar").forEach((bar,i)=>{
+        bar.animate(
+          [{transform:"scaleY(0)"},{transform:"scaleY(1)"}],
+          {duration:850, delay:i*70, easing:"cubic-bezier(.22,.61,.36,1)", fill:"backwards"});
+      });
+      e.target.querySelectorAll(".anim-label,.missing-box,.missing-text").forEach((el,i)=>{
+        el.animate([{opacity:0},{opacity:1}],
+          {duration:500, delay:300+i*40, easing:"ease-out", fill:"backwards"});
+      });
+    });
+  }, {threshold:0.15});
+  ["panel-2d-corrected","panel-2d-asfiled","profit-chart"].forEach(id=>{
+    const box = document.getElementById(id);
+    if(box) growIO.observe(box);
+  });
+
+  const revealIO = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      revealIO.unobserve(e.target);
+      e.target.animate(
+        [{opacity:0, transform:"translateY(18px)"},{opacity:1, transform:"none"}],
+        {duration:650, easing:"cubic-bezier(.22,.61,.36,1)", fill:"backwards"});
+    });
+  }, {threshold:0.1, rootMargin:"0px 0px -4% 0px"});
+  document.querySelectorAll(
+    ".kpi, .chapter, #revenue .card, #table .card, .event," +
+    " .two-col .card, .problem, #method .card," +
+    " section > .kicker, section > h2, section > .lede"
+  ).forEach(el=>revealIO.observe(el));
+
+  // KPI count-up when the strip is visible (final figures are in the
+  // HTML already, so no observer = correct numbers, just no counting).
+  const kpiNums = document.querySelectorAll(".kpi .num");
+  const kpiIO = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      kpiIO.disconnect();
+      kpiNums.forEach((el,i)=>{ if(KPI_TARGETS[i]) countUp(el, KPI_TARGETS[i]); });
+    });
+  }, {threshold:0.4});
+  const strip = document.querySelector(".kpis");
+  if(strip) kpiIO.observe(strip);
+}
+
+/* Print: force final state before the print preview renders. */
+window.addEventListener("beforeprint", ()=>{ revenueChart(); profitChart(); });
+
+/* ---------- First render ---------- */
+corrected = modeCorrectedRadio.checked;
+view3d = view3dRadio.checked;
+revenueChart();
+if(view3d) setView(true);
+profitChart();
+renderTable();
+renderProblems();
+setupMotion();
+</script>
+</body>
+</html>
